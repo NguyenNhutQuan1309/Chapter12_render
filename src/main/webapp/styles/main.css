@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 95%;
+    margin: 2em;
+    max-width: 950px;
+}
+h1, h2 { color: teal; }
+textarea {
+    width: 100%;
+    max-width: 850px;
+    box-sizing: border-box;
+    padding: 0.7em;
+    margin: 0.5em 0;
+    font-family: Consolas, monospace;
+}
+input[type="submit"] {
+    padding: 0.55em 1.3em;
+    cursor: pointer;
+}
+.result { overflow-x: auto; }
+table {
+    border: 1px solid #555;
+    border-collapse: collapse;
+    min-width: 500px;
+    margin-top: 0.7em;
+}
+th, td {
+    border: 1px solid #777;
+    text-align: left;
+    padding: 0.55em;
+}
+th { background: #e8f1f1; }

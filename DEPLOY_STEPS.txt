@@ -1,0 +1,26 @@
+SQLGateway_Render_OneClick - CÁC BƯỚC ĐƯA LÊN RENDER
+
+1. Giải nén ZIP.
+2. Tạo repository GitHub rỗng tên SQLGateway_Render_OneClick.
+3. Mở Terminal ở thư mục có Dockerfile và pom.xml, chạy:
+
+   git init
+   git branch -M main
+   git add .
+   git commit -m "Deploy SQLGateway to Render"
+   git remote add origin https://github.com/USERNAME/SQLGateway_Render_OneClick.git
+   git push -u origin main
+
+4. Vào https://dashboard.render.com/.
+5. New -> Web Service -> chọn repository vừa push.
+6. Branch: main.
+7. Runtime: Docker.
+8. Instance Type: Free.
+9. Root Directory: để trống.
+10. Không nhập Build Command, Start Command hoặc Environment Variables.
+11. Nhấn Deploy Web Service.
+12. Mở URL Render và chạy: SELECT * FROM Users;
+
+Không cần Blueprint, không cần TiDB, không cần MySQL, không cần upload/chạy SQL thủ công.
+
+LƯU Ý: Database dùng H2 in-memory. Dữ liệu tự tạo lại lúc app khởi động và mất khi Render spin down/restart/redeploy. Đây chỉ là bản demo.

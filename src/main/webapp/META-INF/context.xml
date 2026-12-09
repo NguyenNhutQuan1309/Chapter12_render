@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <!-- Database H2 in-memory chạy ngay trong cùng Tomcat container. -->
+    <Resource name="jdbc/murach"
+              auth="Container"
+              type="javax.sql.DataSource"
+              factory="org.apache.tomcat.dbcp.dbcp2.BasicDataSourceFactory"
+              driverClassName="org.h2.Driver"
+              url="jdbc:h2:mem:murach;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1"
+              username="sa"
+              password=""
+              initialSize="1"
+              maxTotal="5"
+              maxIdle="3"
+              minIdle="1"
+              maxWaitMillis="10000"
+              testOnBorrow="true"
+              validationQuery="SELECT 1" />
+</Context>
